@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Chess Royale",
-    "slug": "chess-royale",
+    "slug": "chess-royal-project",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -26,7 +26,7 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "YOUR_EAS_PROJECT_ID"
+        "projectId": "90e2c079-8a9d-4435-b41c-6d02404431a3"
       }
     }
   }
